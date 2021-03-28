@@ -6,4 +6,6 @@
   * POST '/api/users/ - used to post new user to database 
   * POST '/api/session/setUser' - used by set user action to tell the reducer to update the state as the logged in user, or to login a newly signed up user
   * DELETE '/api/session/removeUser'
-...Many More to come ...
+
+
+...many more to come ...
