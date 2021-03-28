@@ -12,6 +12,7 @@ Orbis Tertius is a Genius clone, name subject to change.....
     - Annotations of lyrics
     - Comments on Tracks
   * Future Features
+    - Likes
     - Artist Pages
     - Search by Track name, Artist, and lyrics
     - Tags
