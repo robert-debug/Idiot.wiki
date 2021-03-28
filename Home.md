@@ -22,6 +22,7 @@ Orbis Tertius is a Genius clone, name subject to change.....
 
 
 # Database Schema
+
   ## USERS
     ID PK INT
     USERNAME STRING UNIQUE
@@ -29,10 +30,10 @@ Orbis Tertius is a Genius clone, name subject to change.....
     HASHED-PASSWORD STRING-BINARY
 
   ## TRACKS
-  ID PK INT
-  TITLE STRING
-  ARTIST STRING
-  LYRICS STRING
+    ID PK INT
+    TITLE STRING
+    ARTIST STRING
+    LYRICS STRING
 
   ## ANNOTATIONS
     ID PK INT
@@ -54,5 +55,5 @@ Orbis Tertius is a Genius clone, name subject to change.....
     TAG STRING
     trackID FK >- TRACKS.ID
 
-# Routes
-  * GET 
+# [Routes](...)
+  * Route List 
