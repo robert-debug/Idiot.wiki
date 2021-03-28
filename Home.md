@@ -56,5 +56,5 @@ Orbis Tertius is a Genius clone, name subject to change.....
     TAG STRING
     trackID FK >- TRACKS.ID
 
-# [Routes](...)
+# [Routes](https://github.com/robert-debug/Orbis-Tertius/wiki/Routes)
   * Route List 
