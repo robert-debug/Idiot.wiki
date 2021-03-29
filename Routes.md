@@ -14,9 +14,14 @@
   * DELETE '/api/annotations/:annotationId' - used to deleted an annotation of a specific id
   * GET '/api/comments/:trackId' - used to request from the db all comments related to the track id
   * POST '/api/comments/:trackId' - used to create a comment related to a specific track
-  * PUT '/api/comments/:commentsID - use to edit a comment with a specific id
-  * DELETE '/api/comments/:commentsID - use to delete a comment with a specific id
+  * PUT '/api/comments/:commentsId' - use to edit a comment with a specific id
+  * DELETE '/api/comments/:commentsId' - use to delete a comment with a specific id
+# Bonus Routes
+  * GET '/api/likes/:annotationsId' -used to request likes for specific annotations
+  * POST '/api/likes/:id' -used to create a like for a specific annotation
+  * DELETE '/api/likes/:annotationsId' -used to create a like for a specific annotation
+  
   
 
 
-...many more to come ...
+...more to come ...
