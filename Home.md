@@ -9,8 +9,8 @@ Orbis Tertius is a Genius clone, name subject to change.....
     - Hosting on Heroku
     - New Account Creation, Login and Logout
     - Tracks with lyrics
-    - Annotations of lyrics
-    - Comments on Tracks
+    - CRUD Annotations of lyrics
+    - CRUD Comments on Tracks
   * Future Features
     - Likes
     - Artist Pages
