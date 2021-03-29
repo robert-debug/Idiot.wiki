@@ -13,8 +13,8 @@ Orbis Tertius is a Genius clone, name subject to change.....
     - CRUD Comments on Tracks
   * Future Features
     - Likes
-    - Artist Pages
     - Search by Track name, Artist, and lyrics
+    - Artist Pages
     - Tags
     - Annotations highlighting in lyrics
 
@@ -44,12 +44,20 @@ Orbis Tertius is a Genius clone, name subject to change.....
     userID FK >- USERS.ID
     trackID FK >- TRACKS.ID
 
+  ## BONUS
+
   ## LIKES
+    ID PK INT
     userID FK >- USERS.ID
     annotationsID FK >- ANNOTATIONS.ID
 
   ## TAGS
+    ID PK INT
     TAG STRING
+    
+  ## TAG-TRACKS
+    ID PK INT
+    tagID FK >- TAGS.ID
     trackID FK >- TRACKS.ID
 
 # [Routes](https://github.com/robert-debug/Orbis-Tertius/wiki/Routes)
