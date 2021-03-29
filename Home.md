@@ -31,25 +31,32 @@ Orbis Tertius is a Genius clone, name subject to change.....
     TITLE STRING
     ARTIST STRING
     LYRICS STRING
+  
+  ##LINES
+    ID PK INT
+    ORDERNUM INT
+    LINETEXT STRING
+    trackId INT
+
 
   ## ANNOTATIONS
     ID PK INT
     BODY STRING
     userID FK >- USERS.ID
-    trackID FK >- TRACKS.ID
+    lineID FK >- TRACKS.ID
 
   ## COMMENTS
     ID PK INT
     BODY STRING
-    userID FK >- USERS.ID
-    trackID FK >- TRACKS.ID
+    userId FK >- USERS.ID
+    annotationsId FK >- ANNOTATIONS.ID
 
   ## BONUS
 
   ## LIKES
     ID PK INT
-    userID FK >- USERS.ID
-    annotationsID FK >- ANNOTATIONS.ID
+    userId FK >- USERS.ID
+    annotationsId FK >- ANNOTATIONS.ID
 
   ## TAGS
     ID PK INT
@@ -57,8 +64,8 @@ Orbis Tertius is a Genius clone, name subject to change.....
     
   ## TAG-TRACKS
     ID PK INT
-    tagID FK >- TAGS.ID
-    trackID FK >- TRACKS.ID
+    tagId FK >- TAGS.ID
+    trackId FK >- TRACKS.ID
 
 # [Routes](https://github.com/robert-debug/Orbis-Tertius/wiki/Routes)
   * Route List 
