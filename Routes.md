@@ -6,8 +6,15 @@
   * POST '/api/users/ - used to post new user to database 
   * POST '/api/session/' - used by set user action to tell the reducer to update the state as the logged in user, or to login a newly signed up user
   * DELETE '/api/session/'
-  * GET 'api/tracks/' - use to fetch all the tracks from the db
-  * GET 'api/tracks/:id
+  * GET '/api/tracks/' - used to request all the tracks from the db
+  * GET '/api/tracks/:id - used to request just one user from the state
+  * GET '/api/annotations/:trackId' - used to request all annotations related to a specific track id
+  * POST '/api/annotations/:trackId - used to create a new annotation related to track id
+  * PUT '/api/annotations/:annotationId - used to edit an annotation of a specific id
+  * GET '/api/comments/:trackId' - used to request from the db all comments related to the track id
+  * POST '/api/comments/:trackId' - used to create a comment related to a specific track
+  * PUT 'api/comments/:commentsID - use to edit a comment with a specific id
+
 
 
 ...many more to come ...
