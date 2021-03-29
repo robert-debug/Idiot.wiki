@@ -18,10 +18,6 @@ Orbis Tertius is a Genius clone, name subject to change.....
     - Tags
     - Annotations highlighting in lyrics
 
-# [User Stories and Acceptance Criteria](...)
-  * List of user stories for each feature and their respective acceptance criteria.
-
-
 # Database Schema
 
   ## USERS
