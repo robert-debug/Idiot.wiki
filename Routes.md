@@ -8,7 +8,7 @@
   * DELETE '/api/session/'
   * GET '/api/tracks/' - used to request all the tracks from the db
   * GET '/api/tracks/:id - used to request just one user from the state
-  * GET '/api/tracks/:id/lines - used to request lines for a track
+  
   
  
   
