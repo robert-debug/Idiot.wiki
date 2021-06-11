@@ -1,0 +1,32 @@
+# Database Schema
+
+  ## USERS
+    ID PK INT
+    USERNAME STRING UNIQUE
+    EMAIL STRING UNIQUE
+    HASHED-PASSWORD STRING-BINARY
+
+  ## TRACKS
+    ID PK INT
+    TITLE STRING
+    ARTIST STRING
+    LYRICS STRING
+  
+  ##LINES
+    ID PK INT
+    ORDERNUM INT
+    LINETEXT STRING
+    trackId INT
+
+
+  ## ANNOTATIONS
+    ID PK INT
+    BODY STRING
+    userID FK >- USERS.ID
+    lineID FK >- TRACKS.ID
+
+  ## COMMENTS
+    ID PK INT
+    BODY STRING
+    userId FK >- USERS.ID
+    tracksId FK >- TRACKS.ID
