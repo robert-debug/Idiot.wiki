@@ -1,6 +1,6 @@
-# Welcome to the Orbis Tertius wiki!
+# Welcome to the Idiot wiki!
 
-Orbis Tertius is a Genius clone, name subject to change.....
+Idiot is a Genius clone.
 
 
 # Feature List
