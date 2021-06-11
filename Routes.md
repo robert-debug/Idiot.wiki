@@ -8,11 +8,15 @@
   * DELETE '/api/session/'
   * GET '/api/tracks/' - used to request all the tracks from the db
   * GET '/api/tracks/:id - used to request just one user from the state
-  
-  
+  * GET '/api/lines/tracks/:id - used to request a tracks lines
+  * GET '/api/comments/tracks/:id - used to request a tracks comments
+  * GET '/api/comments/:id - used to request a comment
+  * DELETE '/api/comments/:id - used to destroy a comment
+  * PUT '/api/comments/:id - used to edit a comment
+  * GET '/api/annotations/lines/:id - used to request a lines annotation
+  * GET '/api/annotations/:id - used to request a annotation
+  * DELETE '/api/annotations/:id - used to destroy a annotation
+  * PUT '/api/annotations/:id - used to edit a annotation
+
  
-  
-  
-
-
-...more to come ...
+ 
